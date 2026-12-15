@@ -128,19 +128,13 @@ Each image is counted once under the class with the most boxes. Some images use 
 
 ![Proposed workflow for merging, splitting and augmenting maize leaf images](Figures/augmentation_plan.png)
 
-### Data Split Used in the Main Experiments
+### Data Split
 
-The 9,623 images were split by class in an approximately 7:2:1 ratio using seed 42.
+We grouped images by class and shuffled each group using seed 42. We then divided each group into [training](maize_leaf_diseasev1/train/train.txt), [validation](maize_leaf_diseasev1/val/val.txt) and [test](maize_leaf_diseasev1/test/test.txt) sets in an approximate 7:2:1 ratio.
 
-| Split | Images | Purpose |
-|---|---:|---|
-| [Training](maize_leaf_diseasev1/train/train.txt) | 6,737 | Model fitting |
-| [Validation](maize_leaf_diseasev1/val/val.txt) | 1,926 | Checkpoint selection |
-| [Test](maize_leaf_diseasev1/test/test.txt) | 960 | Performance evaluation |
+### Online Data Augmentation
 
-### Data Augmentation
-
-During training, the data loader applies random transformations as it builds each batch. These transformations leave the split lists unchanged. Validation and test images are evaluated without these training augmentations.
+The data loader applies random transformations to training images as it builds each batch. The split lists remain fixed. Validation and test images undergo no training augmentation.
 
 | Transformation | Training setting |
 |---|---|
