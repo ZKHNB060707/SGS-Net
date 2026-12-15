@@ -122,7 +122,13 @@ The source datasets are [Maize Leaf disease dataset, Roboflow Universe](https://
 
 Each image is counted once under the class with the most boxes. Some images use full-frame boxes as class labels. These boxes do not delineate individual lesions.
 
-### Data Split
+### Dataset Workflow
+
+**Proposed augmentation plan** · Target training set size: 10,105 images.
+
+![Proposed workflow for merging, splitting and augmenting maize leaf images](Figures/augmentation_plan.png)
+
+### Data Split Used in the Main Experiments
 
 The 9,623 images were split by class in an approximately 7:2:1 ratio using seed 42.
 
