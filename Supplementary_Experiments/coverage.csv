@@ -1,0 +1,7 @@
+source,split,images,images_with_full_frame_box,bacterial_leaf_streak,common_rust,corn_leaf_blight,eyespot,gray_leaf_spot,healthy,maize_streak_disease
+rf,train,2792,2,0,558,603,0,581,604,446
+rf,val,805,0,0,164,174,0,157,179,131
+rf,test,417,0,0,81,97,0,87,89,63
+md,train,3945,1003,657,453,723,738,305,385,684
+md,val,1121,261,188,125,205,211,96,104,192
+md,test,543,134,93,64,92,105,39,52,98

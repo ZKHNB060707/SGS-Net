@@ -1,0 +1,15 @@
+{
+  "path": "/root/autodl-tmp/maize_thesis_fixed_split/rf",
+  "names": [
+    "bacterial_leaf_streak",
+    "common_rust",
+    "corn_leaf_blight",
+    "eyespot",
+    "gray_leaf_spot",
+    "healthy",
+    "maize_streak_disease"
+  ],
+  "train": "train.txt",
+  "val": "val.txt",
+  "test": "test.txt"
+}

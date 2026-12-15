@@ -1,0 +1,14 @@
+# Replace path with the absolute path to your extracted dataset.
+path: /absolute/path/to/maize-leaf-yolo-merged
+train: images/train
+val: images/val
+test: images/test
+nc: 7
+names:
+  0: bacterial_leaf_streak
+  1: common_rust
+  2: corn_leaf_blight
+  3: eyespot
+  4: gray_leaf_spot
+  5: healthy
+  6: maize_streak_disease

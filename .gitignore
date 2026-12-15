@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.env
+*.cache
+*.pt
+*.onnx
+*.tar.gz
+*.zip
+runs/
+maize_leaf_diseasev1/images/
+maize_leaf_diseasev1/labels/
