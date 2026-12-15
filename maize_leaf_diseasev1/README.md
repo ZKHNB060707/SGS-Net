@@ -3,9 +3,9 @@
 This directory provides the configuration and exact split lists for the released 9,623-image dataset. The complete image/label archive is distributed separately through the download link in the repository README.
 
 - `data.yaml`: update `path` to the absolute location of the extracted `maize-leaf-yolo-merged` folder.
-- `splits/train.txt`: 6,737 image stems.
-- `splits/val.txt`: 1,926 image stems.
-- `splits/test.txt`: 960 image stems.
+- `train/train.txt`: 6,737 image stems.
+- `val/val.txt`: 1,926 image stems.
+- `test/test.txt`: 960 image stems.
 - `original_dataset_construction.md`: the construction note retained from the original dataset archive.
 
 Split entries are image stems, not full image paths. Some contain spaces or periods: preserve each complete line when reading them.
