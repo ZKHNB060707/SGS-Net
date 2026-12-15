@@ -122,18 +122,29 @@ The source datasets are [Maize Leaf disease dataset, Roboflow Universe](https://
 
 Each image is counted once under the class with the most boxes. Some images use full-frame boxes as class labels. These boxes do not delineate individual lesions.
 
-### Data Split & Augmentation
+### Data Split
 
-```text
-9,623 images
-├── train    6,737   online augmentation during training
-├── val      1,926   model selection
-└── test       960   final evaluation
-```
+The 9,623 images were split by class in an approximately 7:2:1 ratio using seed 42.
 
-The [training configuration](yolo11-main/configs/train.yaml) includes Mosaic, horizontal flips, translation, scaling and HSV adjustments. Online augmentation does not add files to the split lists. The archived [workflow figure](Figures/README.md) uses an earlier count. The counts above follow the released files and training logs.
+| Split | Images | Purpose |
+|---|---:|---|
+| [Training](maize_leaf_diseasev1/train/train.txt) | 6,737 | Model fitting |
+| [Validation](maize_leaf_diseasev1/val/val.txt) | 1,926 | Checkpoint selection |
+| [Test](maize_leaf_diseasev1/test/test.txt) | 960 | Performance evaluation |
 
-[Split lists](maize_leaf_diseasev1/) · [Dataset statistics](yolo11-main/Results/Dataset_Statistics.xlsx) · [Download images, labels and weights](https://pan.baidu.com/s/1m-55hHGkAxeEHPREf2kPKA?pwd=1234) (code `1234`)
+### Data Augmentation
+
+During training, the data loader applies random transformations as it builds each batch. These transformations leave the split lists unchanged. Validation and test images are evaluated without these training augmentations.
+
+| Transformation | Training setting |
+|---|---|
+| Mosaic | Enabled with probability 1.0 and disabled for the final 10 scheduled epochs |
+| Horizontal flip | Probability 0.5 |
+| Translation | Up to 10% of the image width and height |
+| Scaling | Scale factor from 0.5 to 1.5 |
+| HSV color adjustment | Hue 0.015, saturation 0.7, value 0.4 |
+
+[Training configuration](yolo11-main/configs/train.yaml) · [Split lists](maize_leaf_diseasev1/) · [Dataset statistics](yolo11-main/Results/Dataset_Statistics.xlsx) · [Download images, labels and weights](https://pan.baidu.com/s/1m-55hHGkAxeEHPREf2kPKA?pwd=1234) (code `1234`)
 
 ---
 
