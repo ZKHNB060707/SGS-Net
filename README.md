@@ -132,6 +132,16 @@ The workflow illustrates an augmentation target of 10,105 training images.
 
 We grouped images by class and shuffled each group using seed 42. We then divided each group into [training](maize_leaf_diseasev1/train/train.txt), [validation](maize_leaf_diseasev1/val/val.txt) and [test](maize_leaf_diseasev1/test/test.txt) sets in an approximate 7:2:1 ratio.
 
+### Offline Augmentation Example
+
+[enhance_example.py](yolo11-main/enhance_example.py) reconstructs the workflow illustration from the dataset notes. It is a standalone demonstration, separate from the training code. Its outputs do not establish the historical training count.
+
+```bash
+python yolo11-main/enhance_example.py --data /path/to/maize-leaf-yolo-merged --out augmentation_example --seed 42
+```
+
+Use Python with NumPy and OpenCV. Add `--image filename.jpg` to select a training image. The script writes the original and seven independent variants with YOLO labels to a new directory outside the dataset. It records the sampled parameters in `example.json`. The variants cover horizontal and vertical flips, translation, rotation, contrast, Gaussian noise and horizontal motion blur.
+
 ### Online Data Augmentation
 
 The data loader applies random transformations to training images as it builds each batch. The split lists remain fixed. Validation and test images undergo no training augmentation.
@@ -292,6 +302,7 @@ SGS-Net/
 │   ├── Supplementary_Experiments/
 │   ├── weights/
 │   ├── train.py
+│   ├── enhance_example.py
 │   ├── detect.py
 │   ├── val.py
 │   ├── requirements.txt
