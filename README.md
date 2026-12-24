@@ -159,7 +159,7 @@ The data loader applies random transformations to training images as it builds e
 
 Results are means ± sample standard deviations for seeds 0, 26 and 42. Compared with YOLO11n, SGS-Net increased mAP@50 by **0.81 percentage points** and reduced the fused parameter count by **29.73%**.
 
-[19-model comparison](yolo11-main/Results/model_comparison.md) · [Eight ablation configurations](yolo11-main/Results/ablation.md) · [Verification notes](yolo11-main/Results/VERIFICATION.md)
+[19-model comparison](yolo11-main/Results/model_comparison.md) · [Eight ablation configurations](yolo11-main/Results/ablation.md) · [Dataset split and training counts](yolo11-main/Results/dataset_split.md)
 
 ### Supplementary experiment · Section 4.1
 
