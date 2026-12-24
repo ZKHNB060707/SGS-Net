@@ -122,9 +122,9 @@ The source datasets are [Maize Leaf disease dataset, Roboflow Universe](https://
 
 Each image is counted once under the class with the most boxes. Some images use full-frame boxes as class labels. These boxes do not delineate individual lesions.
 
-### Dataset Workflow
+### Training Data Augmentation
 
-**Proposed augmentation plan** · Target training set size: 10,105 images.
+The workflow illustrates an augmentation target of 10,105 training images.
 
 ![Proposed workflow for merging, splitting and augmenting maize leaf images](Figures/augmentation_plan.png)
 
