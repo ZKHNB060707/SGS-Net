@@ -124,7 +124,7 @@ Each image is counted once under the class with the most boxes. Some images use 
 
 ### Training Data Augmentation
 
-The workflow illustrates an augmentation target of 10,105 training images.
+The workflow shows how adding 3,368 augmented images would increase the training set from 6,737 to 10,105 images.
 
 ![Proposed workflow for merging, splitting and augmenting maize leaf images](Figures/augmentation_plan.png)
 
