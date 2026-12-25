@@ -1,4 +1,4 @@
-# SGS-Net: A Lightweight YOLO11n-Based Network for Maize Leaf Disease Detection
+# SGS-Net: A Lightweight Maize Leaf Disease Detector with Spatial Rearrangement and Parameter-Free Attention
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10-blue.svg" alt="Python 3.10">
